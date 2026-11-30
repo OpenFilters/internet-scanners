@@ -1,5 +1,5 @@
-# netsecscan.net
-# PTR: netsecscan.net
+# netsecscan[.]net
+# PTR: netsecscan[.]net
 
 define netsecscan_v4 = {
 	89.248.167.132,

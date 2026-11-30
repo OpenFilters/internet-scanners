@@ -1,6 +1,6 @@
-# HSPO (hspo.io)
+# HSPO (hspo[.]io)
 # Does not identify via PTR!
-# IP Redirect to https://info-scan.hspo.io/
+# IP Redirect to hxxps[:]//info-scan[.]hspo[.]io/
 
 define hspo_v4 = {
     45.134.38.40,

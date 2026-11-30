@@ -8,7 +8,6 @@ The data is provided in the following formats:
 List currently contains data for the following organizations:
 - 360 Quake (quake.360.net)
 - A10 Networks (a10protects.com / a10networks.com)
-- Academy for Internet Research (academyforinternetresearch.org)
 - Adscore (adscore.com)
 - agentcensus (agentcensus.io)
 - Alpha Strike Labs (alphastrike.io)
@@ -19,6 +18,7 @@ List currently contains data for the following organizations:
 - Censys (censys.io / censys.com / censys-scanner.com)
 - Criminal IP / AiSpera (criminalip.com / aispera.com)
 - CrowdStrike Falcon Surface (crowdstrike.com)
+- CyberConvoy Scout (cyberconvoy.co)
 - CyberCube (cybcube.com)
 - CyberGreen Institute (cybergreen.net)
 - CyberOK (cyberok.ru)
@@ -81,9 +81,12 @@ List currently contains data for the following organizations:
 - ZoomEye (zoomeye.ai)
 
 The following scanning projects appear to have become defunct since they were initially tracked in this repository, the latest data snapshot from when they were still considered active is kept in the `inactive` folder for archival purposes:
-- HSPO (hspo.io)
-- netsecscan.net
-- Scanopticon (scanopticon.com)
+- Academy for Internet Research
+- HSPO
+- netsecscan
+- Scanopticon
+Their related domains are also not listed here, as more often than not, they have expired and now redirect to malicious content.
+If you really know what you're doing, they can still be found in the same data snapshots. The maintainer of these lists takes no responsibility if anything happens to your system as a result of visiting the domains.
 
 The `other` file contains scanners that do not belong to any specific organization.
 

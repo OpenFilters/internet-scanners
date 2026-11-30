@@ -1,5 +1,5 @@
-# Academy for Internet Research (academyforinternetresearch.org)
-# PTR: ends with academyforinternetresearch.org
+# Academy for Internet Research (academyforinternetresearch[.]org)
+# PTR: ends with academyforinternetresearch[.]org
 
 define academyforinternetresearch_v4 = {
 	104.156.155.0/24,

@@ -1,5 +1,5 @@
-# Scanopticon (scanopticon.com)
-# PTR: optout.scanopticon.com
+# Scanopticon (scanopticon[.]com)
+# PTR: optout[.]scanopticon[.]com
 
 define scanopticon_v4 = {
 	139.162.190.203,

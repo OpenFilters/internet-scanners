@@ -1,0 +1,15 @@
+# CyberConvoy Scout (cyberconvoy.co)
+# Does not identify via PTR!
+# User-Agent: Mozilla/5.0 (compatible; CyberConvoyScout/1.0; +https://scout.cyberconvoy.co)
+# Source: https://scout.cyberconvoy.co/
+
+define cyberconvoy_v4 = {
+    144.202.92.17,
+    192.248.150.180,
+    45.63.4.69,
+    45.77.61.56,
+}
+
+define cyberconvoy_v6 = {
+    2001:19f0:4000:20fb::/64
+}

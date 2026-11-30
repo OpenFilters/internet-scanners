@@ -3,13 +3,13 @@
 # User-Agent: Mozilla/OnlyScans (optout@onlyscans.com)
 # User-Agent: Mozilla/5.0; Keydrop.io/1.0(onlyscans.com/about);
 # Source: AS402226 OnlyScans LLC
+# Note: The Linode/DigitalOcean IPs appear to be temporary and change often. Reassigned IPs are removed on a best effort basis. The /24 is static.
 
 define onlyscans_v4 = {
-	172.232.113.140,
-	172.233.16.50,
-	172.234.80.139,
-	172.236.190.94,
-	172.239.159.97,
-	172.239.9.150,
+	138.68.7.3,
+	144.126.239.222,
+	159.223.3.153,
+	165.22.206.203,
+	165.227.237.19,
 	68.69.177.0/24,
 }
